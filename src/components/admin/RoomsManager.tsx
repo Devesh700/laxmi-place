@@ -98,7 +98,7 @@ const emptyDraft = (nextOrder: number): RoomDraft => ({
   slug: "",
   description: "",
   type: "Deluxe",
-  pricePerNight: "2500",
+  pricePerNight: "699",
   capacity: "2",
   bedType: "Queen Bed",
   sizeSqFt: "250",

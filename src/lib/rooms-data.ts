@@ -13,12 +13,12 @@ export interface RoomWithAvailability extends Room {
 export const SAMPLE_ROOMS: Room[] = [
   {
     id: "sample-deluxe",
-    name: "Deluxe Heritage Room", // TODO(owner): Replace with actual room name
+    name: "Deluxe Heritage Room",
     slug: "deluxe-heritage-room",
     description:
-      "TODO(owner): Warm, air-conditioned guest room featuring comfortable bedding, soft lighting, and attached modern bath.",
+      "Cozy, air-conditioned guest room featuring comfortable queen bedding, fresh linen, warm lighting, LED TV, and an attached modern bathroom — ideal for solo travellers and couples.",
     type: "Deluxe",
-    pricePerNight: 2499, // TODO(owner): Replace with actual INR tariff
+    pricePerNight: 699,
     capacity: 2,
     bedType: "Queen Bed",
     sizeSqFt: 240,
@@ -46,12 +46,12 @@ export const SAMPLE_ROOMS: Room[] = [
   },
   {
     id: "sample-super-deluxe",
-    name: "Super Deluxe Twin / King", // TODO(owner): Replace with actual room name
+    name: "Super Deluxe Twin / King",
     slug: "super-deluxe-room",
     description:
-      "TODO(owner): Spacious room ideal for families or business travellers, with extra seating and quiet courtyard views.",
+      "Spacious air-conditioned room with a king-size bed, extra seating, work desk, and quiet views — thoughtfully suited for families and travellers seeking added comfort.",
     type: "Super Deluxe",
-    pricePerNight: 3299, // TODO(owner): Replace with actual INR tariff
+    pricePerNight: 799,
     capacity: 3,
     bedType: "King Bed",
     sizeSqFt: 310,
@@ -79,12 +79,12 @@ export const SAMPLE_ROOMS: Room[] = [
   },
   {
     id: "sample-family-suite",
-    name: "Palace Family Suite", // TODO(owner): Replace with actual room name
+    name: "Palace Family Suite",
     slug: "palace-family-suite",
     description:
-      "TODO(owner): Our largest suite designed for family stays, featuring a separate lounge corner and priority dining service.",
+      "Our largest suite tailored for family stays and group pilgrimages, featuring generous bedding, a dedicated lounge corner, mini fridge, and priority room service.",
     type: "Suite",
-    pricePerNight: 4499, // TODO(owner): Replace with actual INR tariff
+    pricePerNight: 999,
     capacity: 4,
     bedType: "1 King + Lounge",
     sizeSqFt: 420,

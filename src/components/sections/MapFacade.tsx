@@ -8,8 +8,10 @@ import { siteConfig } from "@/config/site";
 
 export function MapFacade() {
   const [loaded, setLoaded] = useState(false);
-  const { latitude, longitude } = siteConfig.geo;
-  const embedSrc = `https://www.google.com/maps?q=${latitude},${longitude}&z=15&output=embed`;
+  const mapQuery = encodeURIComponent(
+    `${siteConfig.name}, ${siteConfig.address.streetAddress}, ${siteConfig.address.locality}, ${siteConfig.address.region} ${siteConfig.address.postalCode}`
+  );
+  const embedSrc = `https://www.google.com/maps?q=${mapQuery}&z=16&output=embed`;
 
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-border bg-secondary shadow-[0_8px_30px_rgba(43,33,24,0.06)]">

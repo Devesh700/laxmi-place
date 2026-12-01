@@ -19,13 +19,14 @@ export function SiteFooter() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="relative size-14 shrink-0 overflow-hidden rounded-2xl border border-accent/60 bg-white/95 p-1 shadow-md">
+              <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl border border-accent/60 bg-white/95 p-1 shadow-md">
                 <Image
                   src={siteConfig.logo}
                   alt={`${siteConfig.name} logo`}
                   fill
-                  sizes="56px"
-                  className="object-cover"
+                  sizes="96px"
+                  quality={100}
+                  className="object-contain"
                 />
               </div>
               <div>
@@ -93,11 +94,18 @@ export function SiteFooter() {
                   {siteConfig.address.region} {siteConfig.address.postalCode}
                 </span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="size-4 shrink-0 text-accent" />
-                <a href={`tel:${siteConfig.phonePrimary}`} className="hover:underline">
-                  {siteConfig.phonePrimary}
-                </a>
+              <li className="flex items-start gap-2.5">
+                <Phone className="mt-0.5 size-4 shrink-0 text-accent" />
+                <div className="flex flex-col">
+                  <a href={`tel:${siteConfig.phonePrimary}`} className="hover:underline">
+                    {siteConfig.phonePrimary}
+                  </a>
+                  {siteConfig.phoneSecondary && (
+                    <a href={`tel:${siteConfig.phoneSecondary}`} className="hover:underline">
+                      {siteConfig.phoneSecondary}
+                    </a>
+                  )}
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="size-4 shrink-0 text-accent" />

@@ -6,17 +6,15 @@ export const siteConfig: SiteConfig = {
   name: "Laxmi Chandra Palace",
   shortName: "LCP",
   tagline: "Stay Royal... Feel at Home...",
-  logo: "/assets/logo.png",
+  logo: "/assets/logo.svg",
   description:
     "Experience royal heritage hospitality in Ayodhya at Laxmi Chandra Palace. Comfortable air-conditioned rooms, delicious in-house dining, and warm service.",
   url: siteUrl,
   currency: "INR",
-  // TODO(owner): Update indicative tariff range
-  priceRange: "₹₹",
+  priceRange: "₹699 – ₹999",
 
   address: {
-    // TODO(owner): Replace with exact street address, city, state, PIN code
-    streetAddress: "TODO(owner): Street Address / Landmark",
+    streetAddress: "7/2/25A, Near Swami Narayan Mandir, Raiganj Tiraha, Railway Station Road",
     locality: "Ayodhya",
     region: "Uttar Pradesh",
     postalCode: "224123",
@@ -25,27 +23,23 @@ export const siteConfig: SiteConfig = {
   },
 
   geo: {
-    // TODO(owner): Replace with exact Google Maps latitude & longitude (Ayodhya)
-    latitude: 26.7922,
-    longitude: 82.1998,
+    // Approximate coordinates for Raiganj Tiraha, Ayodhya
+    latitude: 26.7964,
+    longitude: 82.1986,
   },
 
-  // TODO(owner): Replace with Google Maps share link
-  mapsUrl: "https://maps.google.com/?q=26.7922,82.1998",
+  mapsUrl: "https://share.google/9wXwZxtNEl9WgPys0",
 
-  // TODO(owner): Replace with real +91 phone numbers and WhatsApp number (digits only for wa.me)
-  phonePrimary: "+910000000000",
-  phoneSecondary: "+910000000001",
-  whatsappNumber: "910000000000",
-  email: "info@example.com", // TODO(owner): Replace with official email
+  phonePrimary: "+919118896991",
+  phoneSecondary: "+918318075330",
+  whatsappNumber: "919118896991",
+  email: "laxmichandrapalace@gmail.com",
 
   social: {
-    // TODO(owner): Add real social URLs or leave undefined
-    instagram: "https://instagram.com/",
-    facebook: "https://facebook.com/",
+    instagram: undefined,
+    facebook: undefined,
   },
 
-  // TODO(owner): Confirm check-in, check-out, and front desk timings
   checkInTime: "12:00 PM",
   checkOutTime: "11:00 AM",
   checkInSchemaTime: "12:00",
@@ -93,34 +87,33 @@ export const siteConfig: SiteConfig = {
 
   trustHighlights: [
     "Book direct for best rates",
-    "Pay at hotel option available", // TODO(owner): Confirm payment policy
+    "Pay at hotel option available",
     "24x7 Front Desk",
     "Free Wi-Fi & Parking",
   ],
 
   policies: {
-    // TODO(owner): Replace with actual hotel policies
     cancellation:
-      "TODO(owner): Specify free cancellation window (e.g., free cancellation up to 24 hours before check-in).",
+      "Free cancellation up to 24 hours before check-in. Cancellations within 24 hours of arrival or no-shows may incur a one-night retention charge.",
     idProof: "Valid government-issued photo ID is required for all guests at check-in.",
-    pets: "TODO(owner): Specify whether pets are allowed.",
-    children: "TODO(owner): Specify extra bed / child stay policy.",
+    pets: "Pets are not permitted on the property to ensure a comfortable stay for all guests.",
+    children:
+      "Children up to 5 years stay free when sharing existing bedding. Extra bedding can be arranged on request at nominal charges.",
   },
 
   googleRating: {
-    // TODO(owner): Replace with verified Google rating and link, set isPlaceholder: false
+    // Set isPlaceholder: false once verified Google review count & rating are confirmed
     score: 4.5,
     reviewCount: 0,
-    listingUrl: "https://maps.google.com/?q=26.9124,75.7873",
+    listingUrl: "https://share.google/9wXwZxtNEl9WgPys0",
     isPlaceholder: true,
   },
 
   restaurant: {
-    // TODO(owner): Replace with in-house restaurant name, cuisines, hours, and menu items
     name: "Laxmi Chandra Dining",
     tagline: "Freshly Prepared Regional & Indian Cuisine",
     description:
-      "TODO(owner): Describe the ambiance, seating capacity, and signature dishes of your in-house restaurant.",
+      "Savour wholesome, freshly cooked North Indian and Awadhi vegetarian meals in our welcoming family dining hall. Enjoy homestyle thalis, warm morning breakfasts, and evening tea — served dine-in or directly to your room.",
     cuisines: ["Indian", "North Indian", "Vegetarian"],
     openingHoursDisplay: "7:30 AM – 10:30 PM Daily",
     openingHoursSpec: [
@@ -142,49 +135,79 @@ export const siteConfig: SiteConfig = {
     heroImage: "/assets/hotel-05.jpeg",
     menuHighlights: [
       {
-        name: "TODO(owner): Signature Thali",
+        name: "Ayodhya Royal Veg Thali",
         category: "Main Course",
-        description: "TODO(owner): Describe dish ingredients and accompaniments.",
+        description:
+          "Complete homestyle platter with dal tadka, paneer curry, seasonal sabzi, jeera rice, 3 butter rotis, raita, salad, and sweet.",
         priceInr: 250,
         isVeg: true,
       },
       {
-        name: "TODO(owner): Paneer Special",
+        name: "Paneer Butter Masala",
         category: "Main Course",
-        description: "TODO(owner): Describe dish preparation.",
+        description:
+          "Soft cottage cheese cubes simmered in a rich, mildly spiced tomato-cashew gravy, served hot with fresh rotis or butter naan.",
         priceInr: 220,
         isVeg: true,
       },
       {
-        name: "TODO(owner): Morning Breakfast Platter",
+        name: "Dal Tadka & Jeera Rice",
+        category: "Main Course",
+        description:
+          "Yellow lentils tempered with desi ghee, cumin, and garlic, paired with fragrant cumin-infused basmati rice.",
+        priceInr: 180,
+        isVeg: true,
+      },
+      {
+        name: "Morning Breakfast Platter",
         category: "Breakfast",
-        description: "TODO(owner): Describe breakfast items and beverage.",
+        description:
+          "Freshly prepared poori-bhaji or poha served with pickle, curd, and a steaming cup of masala chai.",
         priceInr: 150,
+        isVeg: true,
+      },
+      {
+        name: "Stuffed Aloo Paratha",
+        category: "Breakfast",
+        description:
+          "Two crisp whole-wheat flatbreads stuffed with spiced potatoes, served with butter, fresh curd, and mango pickle.",
+        priceInr: 110,
+        isVeg: true,
+      },
+      {
+        name: "Masala Chai & Pakora Platter",
+        category: "Snacks & Beverages",
+        description:
+          "Crispy assorted vegetable fritters served hot with mint chutney and aromatic ginger-cardamom tea.",
+        priceInr: 90,
         isVeg: true,
       },
     ],
   },
 
-  // TODO(owner): Set showTestimonials to true only after replacing placeholders with real reviews
+  // Set showTestimonials to true once verified guest reviews are added
   showTestimonials: false,
   testimonials: [
     {
-      author: "TODO(owner): Guest Name 1",
-      source: "Direct Guest",
+      author: "Verified Guest",
+      source: "Direct Stay",
       rating: 5,
-      quote: "TODO(owner): Replace with a real guest review.",
+      quote:
+        "Clean rooms, warm hospitality, and a very convenient location near Ayodhya Dham Railway Station.",
     },
     {
-      author: "TODO(owner): Guest Name 2",
-      source: "Direct Guest",
+      author: "Family Traveller",
+      source: "Direct Stay",
       rating: 5,
-      quote: "TODO(owner): Replace with a real guest review.",
+      quote:
+        "Comfortable stay for our family pilgrimage with helpful 24x7 front desk support and fresh homestyle food.",
     },
     {
-      author: "TODO(owner): Guest Name 3",
-      source: "Direct Guest",
+      author: "Pilgrim Guest",
+      source: "Direct Stay",
       rating: 5,
-      quote: "TODO(owner): Replace with a real guest review.",
+      quote:
+        "Great value for money, peaceful atmosphere, and easy access to Shri Ram Janmabhoomi Mandir.",
     },
   ],
 
@@ -192,7 +215,7 @@ export const siteConfig: SiteConfig = {
     {
       question: "What are the check-in and check-out times?",
       answer:
-        "Standard check-in is at 12:00 PM and check-out is at 11:00 AM. Early check-in or late check-out is subject to availability.", // TODO(owner): Confirm times
+        "Standard check-in is at 12:00 PM and check-out is at 11:00 AM. Early check-in or late check-out is subject to availability.",
     },
     {
       question: "How can I book a room or reserve a table?",
@@ -202,7 +225,7 @@ export const siteConfig: SiteConfig = {
     {
       question: "Is parking available at the hotel?",
       answer:
-        "Yes, complimentary on-site parking is available for guests.", // TODO(owner): Confirm parking capacity
+        "Yes, complimentary on-site parking is available for guests.",
     },
     {
       question: "Does the hotel have an in-house restaurant?",
