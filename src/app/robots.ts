@@ -1,8 +1,10 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/config/site";
+import { getDynamicSiteUrl } from "@/lib/site-url";
 
-export default function robots(): MetadataRoute.Robots {
-  const base = siteConfig.url.replace(/\/+$/, "");
+export const dynamic = "force-dynamic";
+
+export default async function robots(): Promise<MetadataRoute.Robots> {
+  const base = await getDynamicSiteUrl();
   return {
     rules: [
       {
